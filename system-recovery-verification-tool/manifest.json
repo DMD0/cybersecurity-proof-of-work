@@ -1,0 +1,24 @@
+{
+  "files": {
+    "config/app.conf": "3c65ec4d7091dbd61d6ef062bdcd0b3d756f7e4e4ebb8f0a7ea760822ef5ff71",
+    "data/records.txt": "937aa492d139b0a7a58ae146eb6933bd3b6e7e3a5c083fa54c31e62ce2195419",
+    "logs/app.log": "234758b6d9aeb10c1f19f887683b4e4ae18385b70b4a01021feec2a8f12da0fc"
+  },
+  "config_file": "config/app.conf",
+  "config_values": {
+    "service_name": "orders",
+    "environment": "production",
+    "debug": "false",
+    "port": "8080"
+  },
+  "log_file": "logs/app.log",
+  "log_must_contain": [
+    "RECOVERY_COMPLETE",
+    "SERVICE_STARTED",
+    "Health check passed"
+  ],
+  "log_must_not_contain": [
+    "FATAL",
+    "RECOVERY_FAILED"
+  ]
+}

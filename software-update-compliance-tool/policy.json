@@ -1,0 +1,1 @@
+{"required_versions":{"Linux":"2026.12","Windows":"2026.12","macOS":"2026.12"},"rule":"Devices below the required version must update by their deadline. After the deadline, or when the version is unknown, the device is isolated from the network until the update is installed and verified."}

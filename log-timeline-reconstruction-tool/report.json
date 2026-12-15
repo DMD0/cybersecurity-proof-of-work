@@ -1,0 +1,131 @@
+{
+  "timeline": [
+    {
+      "line": 2,
+      "time": "2026-12-15T08:01:00",
+      "event": "LOGIN_FAILED",
+      "user": "admin",
+      "ip": "203.0.113.10",
+      "details": "user=admin ip=203.0.113.10",
+      "raw": "2026-12-15 08:01:00 LOGIN_FAILED user=admin ip=203.0.113.10"
+    },
+    {
+      "line": 3,
+      "time": "2026-12-15T08:02:00",
+      "event": "LOGIN_FAILED",
+      "user": "admin",
+      "ip": "203.0.113.10",
+      "details": "user=admin ip=203.0.113.10",
+      "raw": "2026-12-15 08:02:00 LOGIN_FAILED user=admin ip=203.0.113.10"
+    },
+    {
+      "line": 4,
+      "time": "2026-12-15T08:03:00",
+      "event": "LOGIN_FAILED",
+      "user": "admin",
+      "ip": "203.0.113.10",
+      "details": "user=admin ip=203.0.113.10",
+      "raw": "2026-12-15 08:03:00 LOGIN_FAILED user=admin ip=203.0.113.10"
+    },
+    {
+      "line": 5,
+      "time": "2026-12-15T08:04:00",
+      "event": "LOGIN_FAILED",
+      "user": "admin",
+      "ip": "203.0.113.10",
+      "details": "user=admin ip=203.0.113.10",
+      "raw": "2026-12-15 08:04:00 LOGIN_FAILED user=admin ip=203.0.113.10"
+    },
+    {
+      "line": 6,
+      "time": "2026-12-15T08:05:00",
+      "event": "LOGIN_SUCCESS",
+      "user": "admin",
+      "ip": "203.0.113.10",
+      "details": "user=admin ip=203.0.113.10",
+      "raw": "2026-12-15 08:05:00 LOGIN_SUCCESS user=admin ip=203.0.113.10"
+    },
+    {
+      "line": 7,
+      "time": "2026-12-15T08:06:00",
+      "event": "PERMISSION_CHANGED",
+      "user": "admin",
+      "ip": "",
+      "details": "user=admin target=guest new_role=admin",
+      "raw": "2026-12-15 08:06:00 PERMISSION_CHANGED user=admin target=guest new_role=admin"
+    },
+    {
+      "line": 1,
+      "time": "2026-12-15T08:07:00",
+      "event": "FILE_DELETED",
+      "user": "admin",
+      "ip": "",
+      "details": "user=admin file=report.txt",
+      "raw": "2026-12-15 08:07:00 FILE_DELETED user=admin file=report.txt"
+    },
+    {
+      "line": 8,
+      "time": "2026-12-15T08:08:00",
+      "event": "LOGOUT",
+      "user": "admin",
+      "ip": "203.0.113.10",
+      "details": "user=admin ip=203.0.113.10",
+      "raw": "2026-12-15 08:08:00 LOGOUT user=admin ip=203.0.113.10"
+    },
+    {
+      "line": 9,
+      "time": "2026-12-15T09:00:00",
+      "event": "LOGIN_SUCCESS",
+      "user": "jane",
+      "ip": "192.0.2.25",
+      "details": "user=jane ip=192.0.2.25",
+      "raw": "2026-12-15 09:00:00 LOGIN_SUCCESS user=jane ip=192.0.2.25"
+    },
+    {
+      "line": 10,
+      "time": "2026-12-15T09:05:00",
+      "event": "FILE_VIEWED",
+      "user": "jane",
+      "ip": "",
+      "details": "user=jane file=summary.txt",
+      "raw": "2026-12-15 09:05:00 FILE_VIEWED user=jane file=summary.txt"
+    }
+  ],
+  "findings": [
+    {
+      "finding": "Possible password guessing against user 'admin'",
+      "evidence_lines": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "explanation": "4 failed logins for the same user. Repeated failures can mean someone is guessing passwords."
+    },
+    {
+      "finding": "Successful login for 'admin' after 4 failed attempts",
+      "evidence_lines": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "explanation": "A success after many failures may mean the password was guessed. This account should be checked first."
+    },
+    {
+      "finding": "Sensitive action: PERMISSION_CHANGED",
+      "evidence_lines": [
+        7
+      ],
+      "explanation": "Permission changes and file deletions should always be reviewed after an incident."
+    },
+    {
+      "finding": "Sensitive action: FILE_DELETED",
+      "evidence_lines": [
+        1
+      ],
+      "explanation": "Permission changes and file deletions should always be reviewed after an incident."
+    }
+  ]
+}

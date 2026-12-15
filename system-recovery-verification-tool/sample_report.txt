@@ -1,0 +1,36 @@
+SYSTEM RECOVERY VERIFICATION REPORT
+========================================
+[PASS] File exists: config/app.conf
+       Evidence: File was found.
+[PASS] Hash matches: config/app.conf
+       Evidence: Expected 3c65ec4d7091dbd6... and found 3c65ec4d7091dbd6...
+[PASS] File exists: data/records.txt
+       Evidence: File was found.
+[PASS] Hash matches: data/records.txt
+       Evidence: Expected 937aa492d139b0a7... and found 937aa492d139b0a7...
+[PASS] File exists: logs/app.log
+       Evidence: File was found.
+[PASS] Hash matches: logs/app.log
+       Evidence: Expected 234758b6d9aeb10c... and found 234758b6d9aeb10c...
+[PASS] Config value: service_name
+       Evidence: Expected service_name=orders and found service_name=orders.
+[PASS] Config value: environment
+       Evidence: Expected environment=production and found environment=production.
+[PASS] Config value: debug
+       Evidence: Expected debug=false and found debug=false.
+[PASS] Config value: port
+       Evidence: Expected port=8080 and found port=8080.
+[PASS] Log contains: RECOVERY_COMPLETE
+       Evidence: Required evidence was found in the log.
+[PASS] Log contains: SERVICE_STARTED
+       Evidence: Required evidence was found in the log.
+[PASS] Log contains: Health check passed
+       Evidence: Required evidence was found in the log.
+[PASS] Log does not contain: FATAL
+       Evidence: Forbidden error was not found in the log.
+[PASS] Log does not contain: RECOVERY_FAILED
+       Evidence: Forbidden error was not found in the log.
+========================================
+Result: 15/15 checks passed.
+Overall: PASS - recovery is complete and verified.
+Report saved to report.json

@@ -1,0 +1,3 @@
+2026-12-15 09:00:00 LOGIN_SUCCESS user=jane ip=192.0.2.25
+2026-12-15 09:05:00 FILE_VIEWED user=jane file=summary.txt
+2026-12-15 09:30:00 LOGOUT user=jane ip=192.0.2.25

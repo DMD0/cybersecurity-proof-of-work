@@ -1,0 +1,7 @@
+device_id,user,platform,software_version,update_deadline
+LAPTOP-001,jane,Windows,2026.12,2026-12-20
+LAPTOP-002,mike,Windows,2026.11,2026-12-20
+LAPTOP-003,sara,macOS,2026.10,2026-12-10
+LAPTOP-004,admin,Linux,unknown,2026-12-20
+LAPTOP-005,lee,macOS,2026.12,2026-12-20
+LAPTOP-006,amy,Linux,2026.09,2026-12-01

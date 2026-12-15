@@ -1,0 +1,71 @@
+{
+  "as_of": "2026-12-15",
+  "results": [
+    {
+      "device_id": "LAPTOP-001",
+      "user": "jane",
+      "platform": "Windows",
+      "current_version": "2026.12",
+      "required_version": "2026.12",
+      "deadline": "2026-12-20",
+      "status": "COMPLIANT",
+      "evidence": "Version 2026.12 meets required 2026.12.",
+      "message": "No action needed. Your system is up to date."
+    },
+    {
+      "device_id": "LAPTOP-002",
+      "user": "mike",
+      "platform": "Windows",
+      "current_version": "2026.11",
+      "required_version": "2026.12",
+      "deadline": "2026-12-20",
+      "status": "UPDATE_REQUIRED",
+      "evidence": "Version 2026.11 is below required 2026.12. Deadline is in 5 day(s).",
+      "message": "Hi mike, please update LAPTOP-002 from version 2026.11 to 2026.12 by 2026-12-20. You have 5 day(s) left. After the deadline, the device will be isolated from the network until it is updated."
+    },
+    {
+      "device_id": "LAPTOP-003",
+      "user": "sara",
+      "platform": "macOS",
+      "current_version": "2026.10",
+      "required_version": "2026.12",
+      "deadline": "2026-12-10",
+      "status": "ISOLATE",
+      "evidence": "Version 2026.10 is below required 2026.12 and the deadline passed 5 day(s) ago.",
+      "message": "Hi sara, LAPTOP-003 missed the update deadline (2026-12-10) and will be isolated from the network. Please install version 2026.12. The device will rejoin once the update is verified."
+    },
+    {
+      "device_id": "LAPTOP-004",
+      "user": "admin",
+      "platform": "Linux",
+      "current_version": "unknown",
+      "required_version": "2026.12",
+      "deadline": "2026-12-20",
+      "status": "ISOLATE",
+      "evidence": "Software version is unknown, so compliance cannot be proven.",
+      "message": "Hi admin, we cannot verify the software version on LAPTOP-004, so it will be isolated from the network until the required update (2026.12) is installed and verified."
+    },
+    {
+      "device_id": "LAPTOP-005",
+      "user": "lee",
+      "platform": "macOS",
+      "current_version": "2026.12",
+      "required_version": "2026.12",
+      "deadline": "2026-12-20",
+      "status": "COMPLIANT",
+      "evidence": "Version 2026.12 meets required 2026.12.",
+      "message": "No action needed. Your system is up to date."
+    },
+    {
+      "device_id": "LAPTOP-006",
+      "user": "amy",
+      "platform": "Linux",
+      "current_version": "2026.09",
+      "required_version": "2026.12",
+      "deadline": "2026-12-01",
+      "status": "ISOLATE",
+      "evidence": "Version 2026.09 is below required 2026.12 and the deadline passed 14 day(s) ago.",
+      "message": "Hi amy, LAPTOP-006 missed the update deadline (2026-12-01) and will be isolated from the network. Please install version 2026.12. The device will rejoin once the update is verified."
+    }
+  ]
+}

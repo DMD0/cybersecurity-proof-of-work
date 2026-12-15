@@ -1,0 +1,34 @@
+SOFTWARE UPDATE COMPLIANCE REPORT (as of 2026-12-15)
+=======================================================
+
+COMPLIANT (2 device(s))
+-------------------------------------------------------
+  LAPTOP-001  user=jane  Windows  version 2026.12 (required 2026.12)
+    Evidence: Version 2026.12 meets required 2026.12.
+    Message: No action needed. Your system is up to date.
+  LAPTOP-005  user=lee  macOS  version 2026.12 (required 2026.12)
+    Evidence: Version 2026.12 meets required 2026.12.
+    Message: No action needed. Your system is up to date.
+
+UPDATE_REQUIRED (1 device(s))
+-------------------------------------------------------
+  LAPTOP-002  user=mike  Windows  version 2026.11 (required 2026.12)
+    Evidence: Version 2026.11 is below required 2026.12. Deadline is in 5 day(s).
+    Message: Hi mike, please update LAPTOP-002 from version 2026.11 to 2026.12 by 2026-12-20. You have 5 day(s) left. After the deadline, the device will be isolated from the network until it is updated.
+
+ISOLATE (3 device(s))
+-------------------------------------------------------
+  LAPTOP-003  user=sara  macOS  version 2026.10 (required 2026.12)
+    Evidence: Version 2026.10 is below required 2026.12 and the deadline passed 5 day(s) ago.
+    Message: Hi sara, LAPTOP-003 missed the update deadline (2026-12-10) and will be isolated from the network. Please install version 2026.12. The device will rejoin once the update is verified.
+  LAPTOP-004  user=admin  Linux  version unknown (required 2026.12)
+    Evidence: Software version is unknown, so compliance cannot be proven.
+    Message: Hi admin, we cannot verify the software version on LAPTOP-004, so it will be isolated from the network until the required update (2026.12) is installed and verified.
+  LAPTOP-006  user=amy  Linux  version 2026.09 (required 2026.12)
+    Evidence: Version 2026.09 is below required 2026.12 and the deadline passed 14 day(s) ago.
+    Message: Hi amy, LAPTOP-006 missed the update deadline (2026-12-01) and will be isolated from the network. Please install version 2026.12. The device will rejoin once the update is verified.
+
+=======================================================
+Summary: 2 compliant, 1 update required, 3 isolate.
+
+Report saved to report.json

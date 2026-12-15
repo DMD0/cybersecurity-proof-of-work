@@ -1,0 +1,10 @@
+2026-12-15 08:07:00 FILE_DELETED user=admin file=report.txt
+2026-12-15 08:01:00 LOGIN_FAILED user=admin ip=203.0.113.10
+2026-12-15 08:02:00 LOGIN_FAILED user=admin ip=203.0.113.10
+2026-12-15 08:03:00 LOGIN_FAILED user=admin ip=203.0.113.10
+2026-12-15 08:04:00 LOGIN_FAILED user=admin ip=203.0.113.10
+2026-12-15 08:05:00 LOGIN_SUCCESS user=admin ip=203.0.113.10
+2026-12-15 08:06:00 PERMISSION_CHANGED user=admin target=guest new_role=admin
+2026-12-15 08:08:00 LOGOUT user=admin ip=203.0.113.10
+2026-12-15 09:00:00 LOGIN_SUCCESS user=jane ip=192.0.2.25
+2026-12-15 09:05:00 FILE_VIEWED user=jane file=summary.txt

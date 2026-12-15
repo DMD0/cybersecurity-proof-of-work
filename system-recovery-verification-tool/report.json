@@ -1,0 +1,82 @@
+{
+  "overall_passed": true,
+  "passed_count": 15,
+  "total_count": 15,
+  "results": [
+    {
+      "check": "File exists: config/app.conf",
+      "passed": true,
+      "evidence": "File was found."
+    },
+    {
+      "check": "Hash matches: config/app.conf",
+      "passed": true,
+      "evidence": "Expected 3c65ec4d7091dbd6... and found 3c65ec4d7091dbd6..."
+    },
+    {
+      "check": "File exists: data/records.txt",
+      "passed": true,
+      "evidence": "File was found."
+    },
+    {
+      "check": "Hash matches: data/records.txt",
+      "passed": true,
+      "evidence": "Expected 937aa492d139b0a7... and found 937aa492d139b0a7..."
+    },
+    {
+      "check": "File exists: logs/app.log",
+      "passed": true,
+      "evidence": "File was found."
+    },
+    {
+      "check": "Hash matches: logs/app.log",
+      "passed": true,
+      "evidence": "Expected 234758b6d9aeb10c... and found 234758b6d9aeb10c..."
+    },
+    {
+      "check": "Config value: service_name",
+      "passed": true,
+      "evidence": "Expected service_name=orders and found service_name=orders."
+    },
+    {
+      "check": "Config value: environment",
+      "passed": true,
+      "evidence": "Expected environment=production and found environment=production."
+    },
+    {
+      "check": "Config value: debug",
+      "passed": true,
+      "evidence": "Expected debug=false and found debug=false."
+    },
+    {
+      "check": "Config value: port",
+      "passed": true,
+      "evidence": "Expected port=8080 and found port=8080."
+    },
+    {
+      "check": "Log contains: RECOVERY_COMPLETE",
+      "passed": true,
+      "evidence": "Required evidence was found in the log."
+    },
+    {
+      "check": "Log contains: SERVICE_STARTED",
+      "passed": true,
+      "evidence": "Required evidence was found in the log."
+    },
+    {
+      "check": "Log contains: Health check passed",
+      "passed": true,
+      "evidence": "Required evidence was found in the log."
+    },
+    {
+      "check": "Log does not contain: FATAL",
+      "passed": true,
+      "evidence": "Forbidden error was not found in the log."
+    },
+    {
+      "check": "Log does not contain: RECOVERY_FAILED",
+      "passed": true,
+      "evidence": "Forbidden error was not found in the log."
+    }
+  ]
+}

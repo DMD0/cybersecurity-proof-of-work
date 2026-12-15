@@ -1,0 +1,5 @@
+2026-12-15 07:00:00 INFO Service stopped for maintenance
+2026-12-15 07:05:00 INFO Recovery started from known good backup
+2026-12-15 07:10:00 INFO RECOVERY_COMPLETE
+2026-12-15 07:11:00 INFO SERVICE_STARTED service=orders port=8080
+2026-12-15 07:12:00 INFO Health check passed

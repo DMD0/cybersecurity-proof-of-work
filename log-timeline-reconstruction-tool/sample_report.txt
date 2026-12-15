@@ -1,0 +1,29 @@
+INCIDENT TIMELINE (rebuilt in time order)
+=============================================
+2026-12-15 08:01:00  LOGIN_FAILED         user=admin ip=203.0.113.10  (log line 2)
+2026-12-15 08:02:00  LOGIN_FAILED         user=admin ip=203.0.113.10  (log line 3)
+2026-12-15 08:03:00  LOGIN_FAILED         user=admin ip=203.0.113.10  (log line 4)
+2026-12-15 08:04:00  LOGIN_FAILED         user=admin ip=203.0.113.10  (log line 5)
+2026-12-15 08:05:00  LOGIN_SUCCESS        user=admin ip=203.0.113.10  (log line 6)
+2026-12-15 08:06:00  PERMISSION_CHANGED   user=admin target=guest new_role=admin  (log line 7)
+2026-12-15 08:07:00  FILE_DELETED         user=admin file=report.txt  (log line 1)
+2026-12-15 08:08:00  LOGOUT               user=admin ip=203.0.113.10  (log line 8)
+2026-12-15 09:00:00  LOGIN_SUCCESS        user=jane ip=192.0.2.25  (log line 9)
+2026-12-15 09:05:00  FILE_VIEWED          user=jane file=summary.txt  (log line 10)
+
+FINDINGS (each one tied to evidence)
+=============================================
+1. Possible password guessing against user 'admin'
+   Evidence: log lines [2, 3, 4, 5]
+   Why it matters: 4 failed logins for the same user. Repeated failures can mean someone is guessing passwords.
+2. Successful login for 'admin' after 4 failed attempts
+   Evidence: log lines [2, 3, 4, 5, 6]
+   Why it matters: A success after many failures may mean the password was guessed. This account should be checked first.
+3. Sensitive action: PERMISSION_CHANGED
+   Evidence: log lines [7]
+   Why it matters: Permission changes and file deletions should always be reviewed after an incident.
+4. Sensitive action: FILE_DELETED
+   Evidence: log lines [1]
+   Why it matters: Permission changes and file deletions should always be reviewed after an incident.
+
+Report saved to report.json
